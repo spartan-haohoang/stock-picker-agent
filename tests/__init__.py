@@ -1,0 +1,1 @@
+"""Tests for Stock Picker Agent."""
